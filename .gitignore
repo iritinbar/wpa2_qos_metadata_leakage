@@ -1,3 +1,14 @@
+# Added extension
+.vscode/
+
+# Ignore active lock files created when opening pcaps in Wireshark
+*.pcap.lock
+*.pcapng.lock
+
+# Ignore temporary/intermediate extraction files
+*temp*
+*.tmp
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
