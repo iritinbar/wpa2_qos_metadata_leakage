@@ -1,0 +1,53 @@
+flag,run,file,frame,what,ta,ra,tid,protected,retry,frame_len
+be,1,be_1_air.pcap,131,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+be,1,be_1_air.pcap,133,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,182
+be,1,be_1_air.pcap,135,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,0,1,0,182
+be,1,be_1_air.pcap,163,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,1598
+be,1,be_1_air.pcap,525,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,1,1598
+be,1,be_1_wire.pcap,17,"first wired iperf3 packet, ToS 0x00 = DSCP 0",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+be,2,be_2_air.pcap,1,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+be,2,be_2_air.pcap,3,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,386
+be,2,be_2_air.pcap,6,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,0,1,0,248
+be,2,be_2_air.pcap,221,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,1598
+be,2,be_2_air.pcap,356,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,1,1598
+be,2,be_2_wire.pcap,22,"first wired iperf3 packet, ToS 0x00 = DSCP 0",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+bk,1,bk_1_air.pcap,800,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+bk,1,bk_1_air.pcap,805,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,416
+bk,1,bk_1_air.pcap,807,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5,1,0,218
+bk,1,bk_1_air.pcap,3125,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,1,1,0,1598
+bk,1,bk_1_air.pcap,4055,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,1,1,1,1598
+bk,1,bk_1_wire.pcap,71,"first wired iperf3 packet, ToS 0x20 = DSCP 8",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+bk,2,bk_2_air.pcap,72,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+bk,2,bk_2_air.pcap,74,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5,1,0,152
+bk,2,bk_2_air.pcap,76,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,134
+bk,2,bk_2_air.pcap,233,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,1,1,0,1598
+bk,2,bk_2_air.pcap,549,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,1,1,1,1598
+bk,2,bk_2_wire.pcap,15,"first wired iperf3 packet, ToS 0x20 = DSCP 8",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+vi,1,vi_1_air.pcap,86,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,134
+vi,1,vi_1_air.pcap,88,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5,1,0,152
+vi,1,vi_1_air.pcap,95,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+vi,1,vi_1_air.pcap,107,ADDBA Request from phone (names TID in clear),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,4,0,,
+vi,1,vi_1_air.pcap,109,ADDBA Response from ap (names TID in clear),5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,4,0,,
+vi,1,vi_1_air.pcap,121,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,4,1,0,1598
+vi,1,vi_1_air.pcap,124,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,4,1,1,1598
+vi,1,vi_1_wire.pcap,58,"first wired iperf3 packet, ToS 0x88 = DSCP 34",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+vi,2,vi_2_air.pcap,426,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,319
+vi,2,vi_2_air.pcap,427,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+vi,2,vi_2_air.pcap,431,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,0,1,0,201
+vi,2,vi_2_air.pcap,727,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,4,1,0,1598
+vi,2,vi_2_air.pcap,730,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,4,1,1,1598
+vi,2,vi_2_wire.pcap,41,"first wired iperf3 packet, ToS 0x88 = DSCP 34",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+vo,1,vo_1_air.pcap,49,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,134
+vo,1,vo_1_air.pcap,51,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+vo,1,vo_1_air.pcap,53,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5,1,0,152
+vo,1,vo_1_air.pcap,520,ADDBA Request from phone (names TID in clear),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,6,0,,
+vo,1,vo_1_air.pcap,522,ADDBA Response from ap (names TID in clear),5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,6,0,,
+vo,1,vo_1_air.pcap,538,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,6,1,0,1598
+vo,1,vo_1_air.pcap,688,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,6,1,1,1598
+vo,1,vo_1_wire.pcap,16,"first wired iperf3 packet, ToS 0xb8 = DSCP 46",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,
+vo,2,vo_2_air.pcap,7,"first QoS Null (no payload, protected = 0)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,0,0,82
+vo,2,vo_2_air.pcap,10,first other-size phone->AP frame - NOT iperf3 data (e.g. control connection),ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,0,134
+vo,2,vo_2_air.pcap,12,"first AP->phone QoS Data - NOT test traffic, TID chosen by the AP",5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5,1,0,152
+vo,2,vo_2_air.pcap,253,"first iperf3 data frame phone->AP (TID in clear, payload CCMP-encrypted)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,6,1,0,1598
+vo,2,vo_2_air.pcap,279,"first iperf3 retransmission (Retry bit = 1, same seq as original)",ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,6,1,1,1598
+vo,2,vo_2_wire.pcap,16,"first wired iperf3 packet, ToS 0xb8 = DSCP 46",ee:b2:8b:7f:2f:31,e8:97:44:6d:94:2e,,,,

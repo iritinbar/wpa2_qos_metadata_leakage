@@ -1,0 +1,5 @@
+flag,run,file,tos_sent,dscp_sent,frame,time,ta,ra,bssid,protected,action_code,dialog_token,tid,buffer_size,status,t_rel,action,from
+vi,1,vi_1_air.pcap,136,34,107,1795710386.2406847,ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,5c:62:8b:b5:ad:90,0,0,1,4,64,,0.0,ADDBA Request,phone
+vi,1,vi_1_air.pcap,136,34,109,1795710386.244784,5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,1,4,64,0,0.004099369049072266,ADDBA Response,ap
+vo,1,vo_1_air.pcap,184,46,520,1795710928.9644506,ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,5c:62:8b:b5:ad:90,0,0,1,6,64,,0.0,ADDBA Request,phone
+vo,1,vo_1_air.pcap,184,46,522,1795710928.9685216,5c:62:8b:b5:ad:90,ee:b2:8b:7f:2f:31,5c:62:8b:b5:ad:90,0,1,1,6,64,0,0.00407099723815918,ADDBA Response,ap
