@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1300" height="900" viewBox="0 0 1300 900">
+<defs><style>
+.t{font-family:Inter,'DejaVu Sans',sans-serif;fill:#1f2933}
+.h{font-size:19px;font-weight:600}.s{font-size:15px;fill:#52606d}.m{font-size:15.5px}
+.b{font-size:15.5px;font-weight:600}.v{font-size:14.5px;fill:#1f5fbf;font-weight:600}
+.g{font-size:14.5px;fill:#7b8794}
+</style>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f2933"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fbf"/></marker>
+</defs>
+<rect width="1300" height="900" fill="#fff"/>
+<rect x="70" y="30" width="240" height="62" rx="8" fill="#f5f7fa" stroke="#1f2933" stroke-width="1.8"/>
+<text class="t h" x="190" y="58" text-anchor="middle">Phone</text>
+<text class="t s" x="190" y="80" text-anchor="middle">iperf3 client + Wi-Fi stack</text>
+<line x1="190" y1="92" x2="190" y2="810" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="400" y="30" width="240" height="62" rx="8" fill="#eef4fc" stroke="#1f5fbf" stroke-width="1.8"/>
+<text class="t h" x="520" y="58" text-anchor="middle" style="fill:#1f5fbf">Passive observer</text>
+<text class="t s" x="520" y="80" text-anchor="middle">monitor mode, no key</text>
+<line x1="520" y1="92" x2="520" y2="810" stroke="#1f5fbf" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="730" y="30" width="240" height="62" rx="8" fill="#f5f7fa" stroke="#1f2933" stroke-width="1.8"/>
+<text class="t h" x="850" y="58" text-anchor="middle">Access point</text>
+<text class="t s" x="850" y="80" text-anchor="middle">VR300, WPA2-CCMP</text>
+<line x1="850" y1="92" x2="850" y2="810" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="1030" y="30" width="240" height="62" rx="8" fill="#f5f7fa" stroke="#1f2933" stroke-width="1.8"/>
+<text class="t h" x="1150" y="58" text-anchor="middle">Laptop</text>
+<text class="t s" x="1150" y="80" text-anchor="middle">iperf3 server, Ethernet</text>
+<line x1="1150" y1="92" x2="1150" y2="810" stroke="#9aa5b1" stroke-width="1.5"/>
+<rect x="60.0" y="120" width="260" height="58" rx="6" fill="#fff" stroke="#1f2933" stroke-width="1.4"/>
+<text class="t m" x="190" y="146" text-anchor="middle">iperf3 sets ToS 0xB8</text>
+<text class="t m" x="190" y="168" text-anchor="middle">→ DSCP 46 (EF)</text>
+<rect x="60.0" y="200" width="260" height="58" rx="6" fill="#fff" stroke="#1f2933" stroke-width="1.4"/>
+<text class="t m" x="190" y="226" text-anchor="middle">Wi-Fi stack maps</text>
+<text class="t m" x="190" y="248" text-anchor="middle">DSCP 46 → TID 6</text>
+<line x1="190" y1="310" x2="850" y2="310" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a)"/>
+<text class="t b" x="685.0" y="300" text-anchor="middle">ADDBA Request (TID 6)</text>
+<text class="t s" x="685.0" y="332" text-anchor="middle">action frame, Protected = 0</text>
+<circle cx="520" cy="310" r="6" fill="#1f5fbf"/>
+<text class="t v" x="506" y="334" text-anchor="end">reads: TID 6</text>
+<line x1="850" y1="390" x2="190" y2="390" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a)"/>
+<text class="t b" x="685.0" y="380" text-anchor="middle">ADDBA Response (TID 6, status 0)</text>
+<circle cx="520" cy="390" r="6" fill="#1f5fbf"/>
+<text class="t v" x="506" y="414" text-anchor="end">reads: TID 6, accepted</text>
+<line x1="190" y1="480" x2="850" y2="480" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a)"/>
+<text class="t b" x="685.0" y="470" text-anchor="middle">QoS Data (TID 6)</text>
+<text class="t s" x="685.0" y="502" text-anchor="middle">body incl. IP header/DSCP: CCMP-encrypted</text>
+<circle cx="520" cy="480" r="6" fill="#1f5fbf"/>
+<text class="t v" x="506" y="504" text-anchor="end">reads: TID 6, Protected = 1,</text>
+<text class="t v" x="506" y="524" text-anchor="end">seq, Retry, size, timing</text>
+<text class="t g" x="506" y="544" text-anchor="end">cannot read: DSCP, IPs, payload</text>
+<line x1="850" y1="610" x2="190" y2="610" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a)"/>
+<text class="t b" x="685.0" y="600" text-anchor="middle">ACK / Block Ack</text>
+<circle cx="520" cy="610" r="6" fill="#1f5fbf"/>
+<text class="t v" x="506" y="634" text-anchor="end">reads: acknowledgement</text>
+<rect x="725.0" y="655" width="250" height="58" rx="6" fill="#fff" stroke="#1f2933" stroke-width="1.4"/>
+<text class="t m" x="850" y="681" text-anchor="middle">decrypts, verifies MIC,</text>
+<text class="t m" x="850" y="703" text-anchor="middle">bridges to Ethernet</text>
+<line x1="850" y1="770" x2="1150" y2="770" stroke="#1f2933" stroke-width="2.2" marker-end="url(#a)"/>
+<text class="t b" x="1000.0" y="760" text-anchor="middle">Ethernet frame</text>
+<text class="t s" x="1000.0" y="792" text-anchor="middle">ToS 0xB8 = DSCP 46 visible</text>
+<text class="t g" x="60" y="860">Block Ack setup is optional and happens once per TID (it may also follow the first data frames); an existing agreement is reused in later runs.</text>
+<circle cx="68" cy="832" r="6" fill="#1f5fbf"/><text class="t s" x="82" y="837">= point where the passive observer captures the frame over the air</text>
+</svg>
